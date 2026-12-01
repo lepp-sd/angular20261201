@@ -1,3 +1,14 @@
+/*
+* File: element-component.ts
+* Author: Peter Polszkie
+* Copyright: 2026, Mr Polszkie
+* Group: Szoft II-E
+* Date: 2021-12-01
+* Github: https://github.com/lepp-sd/
+* Licenc: MIT
+*/
+
+
 import { Component } from '@angular/core';
 
 @Component({
@@ -18,6 +29,6 @@ export class ElementComponent {
     { nev: 'Fluor', vegyjel: 'F', rendszam: 9, atomtomeg: 18.998, allapot: 'Gáz' },
     { nev: 'Neon', vegyjel: 'Ne', rendszam: 10, atomtomeg: 20.180, allapot: 'Gáz' }
   ];
-
+  if (kemiaiELemek.rendszam<5)
 }
 
